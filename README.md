@@ -8,7 +8,7 @@ At Microsoft, I lead a global content team responsible for documentation of:
 - **Low-code/pro-code enterprise** products, such as [Power Platform](https://learn.microsoft.com/power-platform)
 - **Enterprise SaaS CRM and ERP** products, such as [Dynamics 365](https://learn.microsoft.com/dynamics365/)
 
-I also lead the content engineering team who build the in-house AI tools and automations that help writers plan, create, validate, and maintain docs at scale.
+I also lead the content engineering team, driving the development of in-house AI tools and automation that streamline and scale the end-to-end documentation lifecycle—from planning and creation to validation and ongoing maintenance.
 
 Passionate about the intersection of AI, knowledge systems, developer experience, and customer empowerment.
 
