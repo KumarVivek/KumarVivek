@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="t d" height="320" role="img" viewBox="0 0 1280 320" width="1280">
-  <title id="t">Docs that work for humans and AI agents</title>
+  <title id="t">Knowledge that works for humans and AI agents</title>
   <desc id="d">Editorial banner: a single document page reaching two readers, people and AI agents.</desc>
 
   <defs>
@@ -25,7 +25,7 @@
     </g>
 
     <g fill="#17130F" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="54" letter-spacing="-0.6">
-      <text x="64" y="152">Docs that <tspan font-style="italic">work</tspan> for</text>
+      <text x="64" y="152">Knowledge that <tspan font-style="italic">works</tspan> for</text>
       <text x="64" y="212">humans and AI agents</text>
     </g>
 
