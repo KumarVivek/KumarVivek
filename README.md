@@ -1,4 +1,4 @@
-
+<img src="./media/header.svg" alt="Docs that work for humans and AI agents" width="100%">
 
 ## Hi, I'm Vivek!
 
