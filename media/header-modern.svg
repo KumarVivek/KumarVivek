@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" aria-labelledby="t d" height="320" role="img" viewBox="0 0 1280 320" width="1280">
+  <title id="t">Docs that work for humans and AI agents</title>
+  <desc id="d">Editorial banner: a single document page reaching two readers, people and AI agents.</desc>
+
+  <defs>
+    <clipPath id="frame">
+      <rect height="320" rx="14" width="1280"/>
+    </clipPath>
+
+
+  </defs>
+
+  <g clip-path="url(#frame)">
+    
+    <rect fill="#F2EEE4" height="320" width="1280"/>
+
+    
+    <line stroke="#17130F" stroke-opacity="0.16" stroke-width="1" x1="744" x2="744" y1="40" y2="280"/>
+
+    
+    <g font-family="&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif">
+      <rect fill="#C4452B" height="7" width="7" x="64" y="85"/>
+      <text fill="#6E6456" font-size="11.5" font-weight="600" letter-spacing="2" x="81" y="96">TECHNICAL CONTENT · CONTENT ENGINEERING · AI</text>
+    </g>
+
+    <g fill="#17130F" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="54" letter-spacing="-0.6">
+      <text x="64" y="152">Docs that <tspan font-style="italic">work</tspan> for</text>
+      <text x="64" y="212">humans and AI agents</text>
+    </g>
+
+    <text fill="#655D4F" font-family="&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="16" x="64" y="255">Content strategy, AI-ready documentation, and the tools that build it</text>
+
+    
+    <rect fill="#C4452B" height="200" width="158" x="832" y="68"/>
+    <rect fill="#FEFBF3" height="200" stroke="#17130F" stroke-opacity="0.32" stroke-width="1" width="158" x="822" y="58"/>
+
+    <g fill="#17130F">
+      <rect height="8" rx="1" width="62" x="840" y="82"/>
+      <g fill-opacity="0.24">
+        <rect height="4" rx="2" width="118" x="840" y="102"/>
+        <rect height="4" rx="2" width="102" x="840" y="114"/>
+        <rect height="4" rx="2" width="112" x="840" y="126"/>
+      </g>
+      <line stroke="#17130F" stroke-opacity="0.14" stroke-width="1" x1="840" x2="958" y1="143" y2="143"/>
+      <rect fill="#C4452B" height="4" rx="2" width="38" x="840" y="155"/>
+      <g fill-opacity="0.24">
+        <rect height="4" rx="2" width="114" x="840" y="169"/>
+        <rect height="4" rx="2" width="92" x="840" y="181"/>
+        <rect height="4" rx="2" width="106" x="840" y="193"/>
+      </g>
+    </g>
+
+    
+    <rect fill="#17130F" fill-opacity="0.05" height="26" width="118" x="840" y="212"/>
+    <text fill="#C4452B" font-family="&quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="11" font-weight="700" x="849" y="229">{ }</text>
+    <rect fill="#17130F" fill-opacity="0.3" height="3" width="58" x="872" y="221"/>
+    <rect fill="#17130F" fill-opacity="0.18" height="3" width="38" x="872" y="228"/>
+
+    
+    <g fill="none" stroke="#17130F" stroke-opacity="0.45" stroke-width="1">
+      <path d="M990 158 H1012"/>
+      <path d="M1012 158 C 1036 158, 1034 112, 1062 112 H1088"/>
+      <path d="M1012 158 C 1036 158, 1034 206, 1062 206 H1088"/>
+    </g>
+    <circle cx="1012" cy="158" fill="#17130F" fill-opacity="0.55" r="3"/>
+
+    <circle cx="1096" cy="112" fill="#C4452B" r="4.5"/>
+    <rect fill="#17130F" height="9" width="9" x="1091.5" y="201.5"/>
+
+    <g fill="#655D4F" font-family="&quot;SF Mono&quot;, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1.9">
+      <text x="1116" y="116">PEOPLE</text>
+      <text x="1116" y="210">AGENTS</text>
+    </g>
+  </g>
+</svg>
