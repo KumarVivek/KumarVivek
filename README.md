@@ -16,10 +16,10 @@ Passionate about the intersection of AI, knowledge systems, developer experience
 
 ### What I focus on
 
-- **Agent-ready documentation:** structuring content so AI agents and copilots can retrieve and ground on it reliably
+- **AI in the content workflow:** automating the repetitive parts of docs work and grounding it in product code so writers spend more time on judgment
+- **Agent-ready documentation:** designing content so AI agents and Copilot can retrieve and ground on it reliably
 - **Self-serve over support:** content that answers the question before a support ticket gets filed
-- **AI in the content workflow:** automating the repetitive parts of docs work so writers spend time on judgment
-- **Building teams:** content PMs, writers, and engineers working with Design, Engineering, Marketing, and Support
+- **Building global teams:** content PMs, writers, and engineers working with Design, Engineering, Marketing, and Support
 
 ---
 
