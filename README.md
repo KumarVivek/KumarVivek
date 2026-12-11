@@ -11,7 +11,6 @@ At Microsoft, I lead a global content team responsible for documentation for:
 I also lead the content engineering team who build the in-house AI tools and automations that help writers plan, create, validate, and maintain docs at scale.
 
 Passionate about the intersection of AI, knowledge systems, developer experience, and customer empowerment.
-
 ---
 
 ### What I focus on
