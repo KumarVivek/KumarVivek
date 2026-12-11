@@ -21,7 +21,7 @@
     
     <g font-family="&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif">
       <rect fill="#C4452B" height="7" width="7" x="64" y="85"/>
-      <text fill="#6E6456" font-size="11.5" font-weight="600" letter-spacing="2" x="81" y="96">TECHNICAL CONTENT · CONTENT ENGINEERING · AI</text>
+      <text fill="#6E6456" font-size="16" font-weight="600" letter-spacing="1.5" x="81" y="96">TECHNICAL CONTENT · CONTENT ENGINEERING · AI</text>
     </g>
 
     <g fill="#17130F" font-family="Georgia, &quot;Times New Roman&quot;, serif" font-size="54" letter-spacing="-0.6">
@@ -29,7 +29,7 @@
       <text x="64" y="212">humans and AI agents</text>
     </g>
 
-    <text fill="#655D4F" font-family="&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="16" x="64" y="255">Content strategy, AI-ready documentation, and the tools that build it</text>
+    <text fill="#655D4F" font-family="&quot;Helvetica Neue&quot;, Helvetica, Arial, sans-serif" font-size="18" x="64" y="255">Content strategy, AI-ready documentation, and the tools that build it</text>
 
     
     <rect fill="#C4452B" height="200" width="158" x="832" y="68"/>
