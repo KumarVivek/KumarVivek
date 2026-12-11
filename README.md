@@ -2,7 +2,7 @@
 
 ## Hi, I'm Vivek!
 
-At Microsoft, I lead a global content team responsible for documentation for:
+At Microsoft, I lead a global content team responsible for documentation of:
 
 - **AI** products, such as [Agent 365](https://learn.microsoft.com/microsoft-agent-365), [Autopilot](https://learn.microsoft.com/copilot/autopilot), [Copilot Code](https://learn.microsoft.com/copilot/code), [Copilot Cowork](https://learn.microsoft.com/copilot/microsoft-365/cowork/), and [Copilot Studio](https://learn.microsoft.com/microsoft-copilot-studio/)
 - **Low-code/pro-code enterprise** products, such as [Power Platform](https://learn.microsoft.com/power-platform)
