@@ -14,7 +14,8 @@ An unofficial iOS app for the Hindu Temple and Cultural Center in Bothell, Washi
 - **Puja schedule and temple services,** including priest services and how to reach the temple office
 - **Your visit on the Lock Screen,** with a countdown to what's next
 - **Home Screen widgets** for today's schedule and the next festival
-- **Bhagavad Gita verse of the day** and the temple's latest Facebook posts
+- **Bhagavad Gita verse of the day** along with shorts from YouTube: [@TheGitaForEveryday](https://www.youtube.com/@TheGitaForEveryday/shorts)
+- **Temple's latest Facebook posts** from the official page: [@htccwa](https://www.facebook.com/htccwa/)
 
 ## Common questions
 
@@ -31,11 +32,9 @@ While the temple is open, tap **Visiting today?** on the Home tab. To have it st
 The app reads the temple's website and public calendar, so changes there appear in the app. Pull down to refresh. If it's still wrong, let us know.
 
 ## Privacy
-
-The app collects no data and has no accounts, ads or tracking. Reminders are scheduled on your phone, and your location is never shared with the app. The Facebook section loads content directly from Facebook, which has its own privacy policy.
+The app collects no data and has no accounts, ads or tracking. Reminders are scheduled on your phone, and your location is never shared with the app. The Facebook section loads content directly from Facebook, and Gita videos play in YouTube's privacy-enhanced player. Each has its own privacy policy.
 
 ## Contact
-
 Found a problem or have an idea? Email **[bothelltempleapp@duck.com](mailto:bothelltempleapp@duck.com)** or use **More › Send feedback** in the app, which includes your app version to help us look into it.
 
 Requires iOS 26 or later.
